@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" role="img" aria-label="Isometric block arena illustration">
+<defs>
+ <pattern id="grid" width="20" height="10" patternUnits="userSpaceOnUse"><path d="M0 5 10 0 20 5 10 10Z" fill="none" stroke="#77b6c3" stroke-opacity=".22"/></pattern>
+ <linearGradient id="top" x2="1" y2="1"><stop stop-color="#467e89"/><stop offset="1" stop-color="#293b65"/></linearGradient>
+ <linearGradient id="side" x2="0" y2="1"><stop stop-color="#334b6d"/><stop offset="1" stop-color="#18263f"/></linearGradient>
+</defs>
+<g stroke="#6893ac" stroke-width="1">
+ <path d="M35 152 257 43 485 154 259 266Z" fill="url(#top)"/>
+ <path d="M35 152 259 266 259 286 35 172Z" fill="url(#side)"/>
+ <path d="M259 266 485 154 485 174 259 286Z" fill="#202e50"/>
+ <path d="M35 152 257 43 485 154 259 266Z" fill="url(#grid)"/>
+ <path d="M79 151 257 64 443 154 260 245Z" fill="#254159"/>
+ <path d="M100 150 257 73 422 153 260 232Z" fill="#315768"/>
+ <path d="M117 150 258 81 403 151 260 222Z" fill="url(#top)"/>
+ <path d="M117 150 258 81 403 151 260 222Z" fill="url(#grid)"/>
+</g>
+<g fill="#536a89" stroke="#89a9bd" stroke-width="1">
+ <path d="M54 139 78 127 100 138 77 150Z"/><path d="M54 139 77 150 77 119 54 108Z" fill="#354c68"/><path d="M77 150 100 138 100 107 77 119Z" fill="#263c59"/><path d="M54 108 77 119 100 107 77 96Z"/>
+ <path d="M225 63 248 51 270 62 248 74Z"/><path d="M225 63 248 74 248 43 225 32Z" fill="#354c68"/><path d="M248 74 270 62 270 31 248 43Z" fill="#263c59"/><path d="M225 32 248 43 270 31 248 20Z"/>
+ <path d="M407 143 430 132 452 143 430 154Z"/><path d="M407 143 430 154 430 123 407 112Z" fill="#354c68"/><path d="M430 154 452 143 452 112 430 123Z" fill="#263c59"/><path d="M407 112 430 123 452 112 430 101Z"/>
+</g>
+<g fill="#64e6ec"><path d="M59 116 72 122 72 132 59 126Z"/><path d="M230 40 243 46 243 56 230 50Z"/><path d="M412 120 425 126 425 136 412 130Z"/></g>
+<g fill="#a994ff"><path d="M82 122 95 115 95 126 82 133Z"/><path d="M253 46 265 39 265 50 253 57Z"/><path d="M435 126 447 119 447 130 435 137Z"/></g>
+<path d="M145 150 258 95 376 152 260 209Z" fill="none" stroke="#66e8ed" stroke-width="2" stroke-dasharray="5 4"/>
+<g fill="#70e7f1" opacity=".75"><path d="m20 88 4-3 4 3-4 3Z"/><path d="m370 49 5-3 5 3-5 3Z"/><path d="m479 94 4-3 4 3-4 3Z"/></g>
+</svg>

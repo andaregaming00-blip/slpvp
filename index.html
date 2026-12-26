@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101619">
+  <meta name="description" content="GladeisPvP competitive Minecraft network. Explore combat kits, tier rankings and live matches.">
+  <title>GladeisPvP Network</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="oxanium.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="hero-world.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="loader.js"></script>
+  <noscript><style>.loading-screen{display:none!important}</style></noscript>
+</head>
+<body>
+  <div class="loading-screen" id="loading-screen" role="status" aria-live="polite" aria-label="Loading GladeisPvP">
+    <div class="loading-grid" aria-hidden="true"></div>
+    <div class="loading-content">
+      <div class="loading-cube" aria-hidden="true">
+        <i class="cube-front"></i><i class="cube-back"></i><i class="cube-right"></i>
+        <i class="cube-left"></i><i class="cube-top"></i><i class="cube-bottom"></i>
+      </div>
+      <div class="loading-brand">GLADEIS<span>PVP</span></div>
+      <div class="loading-caption" id="loading-caption">Loading the network</div>
+      <div class="loading-track" aria-hidden="true"><div id="loading-fill"></div></div>
+      <div class="loading-percent" id="loading-percent">0%</div>
+    </div>
+    <button type="button" class="loading-skip" id="loading-skip">Skip intro <span aria-hidden="true">→</span></button>
+  </div>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="top">
+    <div class="bar">
+      <a class="brand" href="#home" aria-label="GladeisPvP home">
+        <img class="brand-mark" src="mark.svg" alt="" width="43" height="46">
+        <span class="brand-type"><strong>GLADEIS<span>PVP</span></strong><small>NETWORK</small></span>
+      </a>
+      <nav id="main-nav" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#kits">Kits</a><a href="#leaderboards">Leaderboards</a>
+        <a href="#tiers">Tiers</a><a href="#matches">Matches</a><a href="#store">Store</a>
+      </nav>
+      <div class="header-actions">
+        <a class="join-link" href="#client">Join server <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="content"></main>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand"><a class="brand" href="#home"><img class="brand-mark" src="mark.svg" alt="" width="39" height="42"><span class="brand-type"><strong>GLADEIS<span>PVP</span></strong><small>NETWORK</small></span></a>
+        <p>Competitive Minecraft PvP. Built for the arena.</p>
+      </div>
+      <div class="footer-links"><a href="#kits">Combat kits</a><a href="#leaderboards">Leaderboards</a><a href="#profiles">Player profiles</a><a href="#client">Join server</a></div>
+    </div>
+    <div class="container footer-bottom"><span>GladeisPvP Network</span><span>Java Edition · Community network</span></div>
+  </footer>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
